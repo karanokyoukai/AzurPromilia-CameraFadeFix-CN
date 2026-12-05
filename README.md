@@ -13,7 +13,7 @@
 
 ## 下载
 
-请前往本仓库的 Releases 页面下载国服版 EXE、说明文档和校验值：
+请前往本仓库的 Releases 页面下载唯一的国服版发布 ZIP。ZIP 内包含 EXE、说明文档和校验值，不包含源码：
 
 https://github.com/karanokyoukai/AzurPromilia-CameraFadeFix-CN/releases
 
