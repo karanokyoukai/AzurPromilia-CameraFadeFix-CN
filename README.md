@@ -128,6 +128,4 @@ U:\AzurPromilia\AzurPromilia_Game\CameraFadeFix\
 
 ## 源码说明
 
-公开发布包仅包含国服兼容版 EXE、说明文档和校验值，不包含源码。
-
-国服兼容源码维护在作者 `shadows_s` 的私有仓库中。
+因原作者未公开源代码，因此该仓库公开发布包仅包含国服兼容版 EXE、说明文档和校验值，不包含源码。
